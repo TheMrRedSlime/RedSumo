@@ -1,0 +1,9 @@
+main: me.redslime.RedSumo
+version: 1.0
+name: RedSumo
+author: TheMrRedSlime
+api-version: 1.13
+commands:
+  sumo:
+    description: Sumo plugin command
+    usage: /sumo <join|setblock|radius|reload>
